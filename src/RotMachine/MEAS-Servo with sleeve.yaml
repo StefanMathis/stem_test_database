@@ -1,5 +1,5 @@
 ---
-MotorRot:
+RotMachine:
   name: MEAS-Servo
   stator: 
     core:
@@ -13,21 +13,21 @@ MotorRot:
       pole_pairs: 5
       skew_angle: 0.0 deg
       air_gap: 
-        AirGapSlotted:
+        SlottedAirGap:
           slots: 12
           starts_in_slot_middle: false
           carter_factor_model: Bin12
           slot:
-            SlotTrapezoidOpen:
+            OpenTrapezoidSlot:
               opening_width: 9.6 mm
               height: 20 mm
               opening_height: 1 mm
-              angle_slot: 30.0 deg
+              slot_angle: 30.0 deg
               bottom_radius: 0.0 mm
-              effective_opening_height: 1 mm
+              opening_height: 1 mm
               consider_tooth_tip_leakage: false
     winding:
-      WindingToothCoil:
+      ToothCoilWinding:
         slots: 12
         pole_pairs: 5
         phases: 3
@@ -42,12 +42,8 @@ MotorRot:
               name: "Copper"
             slot_fill_factor_conductor: 0.375
             slot_fill_factor_overall: 0.4
-        zone_plan_method: Tingley
+        winding_table_constructor: Tingley
     surface_magnet: ~
-    sleeve:
-      thickness: 1 mm
-      material:
-        name: "SmCo MEAS-Servo"
   rotor: 
     core:
       air_gap_radius: 31.5 mm
@@ -60,7 +56,7 @@ MotorRot:
       skew_angle: 0.0 deg
       air_gap: 
         StraightIndentsAirGap:
-          number_segments: 0
+          num_segments: 0
           indent_width: 5.8 mm
           indent_depth: 0.0 mm
           indents_per_pole: 3

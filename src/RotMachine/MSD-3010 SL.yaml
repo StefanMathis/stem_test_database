@@ -1,5 +1,5 @@
 ---
-MotorRot:
+RotMachine:
   name: MSD-3010 SL
   stator: 
     core:
@@ -13,7 +13,7 @@ MotorRot:
       pole_pairs: 5
       skew_angle: 15 deg
       air_gap: 
-        AirGapSlotted:
+        SlottedAirGap:
           slots: 30
           starts_in_slot_middle: false
           carter_factor_model: Bin12
@@ -31,7 +31,7 @@ MotorRot:
               opening_radius: 0.0 mm
               consider_tooth_tip_leakage: false
     winding:
-      WindingToothCoil:
+      ToothCoilWinding:
         slots: 30
         pole_pairs: 5
         phases: 3
@@ -46,7 +46,7 @@ MotorRot:
               name: "Copper"
             slot_fill_factor_conductor: 0.33
             slot_fill_factor_overall: 0.352
-        zone_plan_method: Tingley
+        winding_table_constructor: Tingley
         concentric_coils: false
     surface_magnet: ~
   rotor: 
@@ -61,7 +61,7 @@ MotorRot:
       skew_angle: 0.0 deg
       air_gap: 
         StraightIndentsAirGap:
-          number_segments: 0
+          num_segments: 0
           indent_width: 5.8 mm
           indent_depth: 0.0 mm
           indents_per_pole: 3

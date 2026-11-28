@@ -1,5 +1,5 @@
 ---
-MotorRot:
+RotMachine:
   name: FLS-364 V1
   stator: 
     core:
@@ -13,7 +13,7 @@ MotorRot:
       pole_pairs: 2
       skew_angle: 0.0
       air_gap: 
-        AirGapSlotted:
+        SlottedAirGap:
           slots: 36
           starts_in_slot_middle: false
           carter_factor_model: Bin12
@@ -23,7 +23,7 @@ MotorRot:
               opening_width: 2 mm
               height: 17.75 mm
               opening_height: 0.75 mm
-              angle_slot: 10 deg
+              slot_angle: 10 deg
               bottom_radius: 0.5 mm
               top_radius: 1 mm
               opening_radius: 0.0 mm
@@ -59,7 +59,7 @@ MotorRot:
                     inner_diameter: 0.0 mm
                     insulation_thickness: 0.05325 mm
                 number_wires: 3
-        zone_plan_method: Tingley
+        winding_table_constructor: Tingley
         concentric_coils: false
     surface_magnet: ~
   rotor: 
@@ -74,7 +74,7 @@ MotorRot:
       pole_pairs: 2
       skew_angle: 0.0
       air_gap: 
-        AirGapSlotted:
+        SlottedAirGap:
           slots: 28
           starts_in_slot_middle: false
           carter_factor_model: Bin12
@@ -86,17 +86,17 @@ MotorRot:
               opening_width: 1.5 mm
               height: 6.79 mm
               opening_height: 0.75 mm
-              angle_slot: -360/28 deg
+              slot_angle: -360/28 deg
               angle_bottom: 
                 bottom_width: 6.76 mm
                 side_bottom_width: 6.76 mm
                 bottom_height: 0.0 mm
-                angle_slot: -360/28 deg
+                slot_angle: -360/28 deg
               angle_top:
                 top_width: 1.5 mm
                 side_top_width: 8 mm
                 top_height: 0.5 mm
-                angle_slot: -360/28 deg
+                slot_angle: -360/28 deg
               bottom_radius: 0.0 mm
               slope_bottom_radius: 0.0 mm
               top_radius: 0.0 mm

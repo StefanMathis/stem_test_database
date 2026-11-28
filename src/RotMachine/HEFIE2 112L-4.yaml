@@ -1,5 +1,5 @@
 ---
-MotorRot:
+RotMachine:
   name: HEFIE2 112L-4
   stator: 
     core:
@@ -13,7 +13,7 @@ MotorRot:
       pole_pairs: 2
       skew_angle: 0.0 deg
       air_gap: 
-        AirGapSlotted:
+        SlottedAirGap:
           slots: 36
           starts_in_slot_middle: false
           carter_factor_model: Bin12
@@ -23,7 +23,7 @@ MotorRot:
               opening_width: 2.5 mm
               height: 17.3 mm
               opening_height: 0.62 mm
-              angle_slot: 10 deg
+              slot_angle: 10 deg
               bottom_radius: 1.2 mm
               top_radius: 1 mm
               opening_radius: 0.0 mm
@@ -51,7 +51,7 @@ MotorRot:
                     inner_diameter: 0.0 mm
                     insulation_thickness: 0.04725 mm
                 number_wires: 3
-        zone_plan_method: Tingley
+        winding_table_constructor: Tingley
         concentric_coils: false
     surface_magnet: ~
   rotor: 
@@ -66,7 +66,7 @@ MotorRot:
       pole_pairs: 2
       skew_angle: 0.0 deg
       air_gap: 
-        AirGapSlotted:
+        SlottedAirGap:
           slots: 28
           starts_in_slot_middle: false
           carter_factor_model: Bin12
@@ -76,7 +76,7 @@ MotorRot:
               opening_width: 1.1 mm
               height: 17.93 mm
               opening_height: 0.68 mm
-              angle_slot: -360/28 deg
+              slot_angle: -360/28 deg
               bottom_radius: 0.48639178672308433 mm
               top_radius: 1.88 mm
               opening_radius: 0.0 mm

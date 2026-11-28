@@ -1,5 +1,5 @@
 ---
-MotorRot:
+RotMachine:
   name: "Spindle drive DL"
   stator: 
     core:
@@ -13,7 +13,7 @@ MotorRot:
       pole_pairs: 1
       skew_angle: 0.0 deg
       air_gap: 
-        AirGapSlotted:
+        SlottedAirGap:
           slots: 18
           starts_in_slot_middle: false
           carter_factor_model: Bin12
