@@ -18,7 +18,7 @@ RotMachine:
           starts_in_slot_middle: false
           carter_factor_model: Bin12
           slot:
-            SlotTrapezoidSemi:
+            SemiTrapezoidSlot:
               bottom_width: 6.91 mm
               opening_width: 2.5 mm
               height: 17.3 mm
@@ -29,28 +29,27 @@ RotMachine:
               opening_radius: 0.0 mm
               consider_tooth_tip_leakage: true
     winding:
-      WindingDistributed:
+      DistributedWinding:
         slots: 36
         pole_pairs: 2
         phases: 3
         layers: 1
-        coil_span_reduction: 0
-        zone_span_variation: 0
+        coil_throw_reduction: 0
+        zone_shift: 0
         turns_per_coil: 42
         parallel_paths: 1
         connection: Delta
         end_winding_leakage_coefficient: 0.25
         wire:
           StrandedWire:
-            strand_list:
-              - wire:
-                  RoundWire:
-                    conductor_material:
-                      name: "Copper"
-                    outer_diameter: 0.63 mm
-                    inner_diameter: 0.0 mm
-                    insulation_thickness: 0.04725 mm
-                number_wires: 3
+            - wire:
+                RoundWire:
+                  conductor_material:
+                    name: "Copper"
+                  outer_diameter: 0.63 mm
+                  inner_diameter: 0.0 mm
+                  insulation_thickness: 0.04725 mm
+              number_wires: 3
         winding_table_constructor: Tingley
         concentric_coils: false
     surface_magnet: ~
@@ -71,7 +70,7 @@ RotMachine:
           starts_in_slot_middle: false
           carter_factor_model: Bin12
           slot:
-            SlotTrapezoidSemi:
+            SemiTrapezoidSlot:
               bottom_width: 0.9727835734461687 mm
               opening_width: 1.1 mm
               height: 17.93 mm
@@ -88,8 +87,7 @@ RotMachine:
         end_winding_leakage_coefficient: 0.35
         wire:
           CastWire:
-            conductor_material:
-              name: "Die-cast aluminium"
+            name: "Die-cast aluminium"
         end_ring_width: 11 mm
         end_ring_height: 22 mm
         consider_current_displacement: true

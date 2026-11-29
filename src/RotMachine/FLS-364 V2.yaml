@@ -18,7 +18,7 @@ RotMachine:
           starts_in_slot_middle: false
           carter_factor_model: Bin12
           slot:
-            SlotTrapezoidSemi:
+            SemiTrapezoidSlot:
               bottom_width: 9.21 mm
               opening_width: 2 mm
               height: 17.75 mm
@@ -29,13 +29,13 @@ RotMachine:
               opening_radius: 0.0 mm
               consider_tooth_tip_leakage: true
     winding:
-      WindingDistributed:
+      DistributedWinding:
         slots: 36
         pole_pairs: 2
         phases: 3
         layers: 1
-        coil_span_reduction: 0
-        zone_span_variation: 0
+        coil_throw_reduction: 0
+        zone_shift: 0
         turns_per_coil: 31
         parallel_paths: 1
         connection: Star
@@ -79,28 +79,28 @@ RotMachine:
           starts_in_slot_middle: true
           carter_factor_model: Bin12
           slot:
-          SlotTrapezoidSemi:
+          SemiTrapezoidSlot:
               bottom_width: 6.76 mm
               top_width: 1.5 mm
-              side_top_width: 8 mm
+              top_side_width: 8 mm
               opening_width: 1.5 mm
               height: 6.79 mm
               opening_height: 0.75 mm
               slot_angle: -360/28 deg
-              angle_bottom: 
+              bottom_angle: 
                 bottom_width: 6.76 mm
-                side_bottom_width: 6.76 mm
+                bottom_side_width: 6.76 mm
                 bottom_height: 0.0 mm
                 slot_angle: -360/28 deg
-              angle_top:
+              top_angle:
                 top_width: 1.5 mm
-                side_top_width: 8 mm
+                top_side_width: 8 mm
                 top_height: 0.5 mm
                 slot_angle: -360/28 deg
               bottom_radius: 0.0 mm
-              slope_bottom_radius: 0.0 mm
+              bottom_side_radius: 0.0 mm
               top_radius: 0.0 mm
-              slope_top_radius: 0.0 mm
+              top_side_radius: 0.0 mm
               opening_radius: 0.0 mm
               consider_tooth_tip_leakage: true
       flux_barrier: 

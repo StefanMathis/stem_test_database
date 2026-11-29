@@ -18,7 +18,7 @@ RotMachine:
           starts_in_slot_middle: false
           carter_factor_model: Bin12
           slot:
-            SlotTrapezoidSemi:
+            SemiTrapezoidSlot:
               tooth_width: 4.6 mm
               air_gap_radius: 38.2 mm
               yoke_radius: 63 mm
@@ -31,7 +31,7 @@ RotMachine:
               opening_radius: 0.0 mm
               consider_tooth_tip_leakage: false
     winding:
-      WindingDistributed:
+      DistributedWinding:
         slots: 24
         pole_pairs: 5
         phases: 3
