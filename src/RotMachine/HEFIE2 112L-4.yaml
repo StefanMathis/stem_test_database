@@ -49,7 +49,7 @@ RotMachine:
                   outer_diameter: 0.63 mm
                   inner_diameter: 0.0 mm
                   insulation_thickness: 0.04725 mm
-              number_wires: 3
+              num_wires: 3
         winding_table_constructor: Tingley
         concentric_coils: false
     surface_magnet: ~
