@@ -1,6 +1,6 @@
 ---
 RotMachine:
-  name: HEFIE2 112L-4
+  name: ASM112 IE2 4 kW
   stator: 
     core:
       air_gap_radius: 51.5 mm
